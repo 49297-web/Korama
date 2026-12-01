@@ -120,4 +120,3 @@ def test_login_case_insensitive():
     u = mkuser()
     r = requests.post(f"{API}/auth/login", json={"username": u["user"]["username"].upper(), "password": "test1234"})
     assert r.status_code == 200
-
